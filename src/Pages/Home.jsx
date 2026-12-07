@@ -10,7 +10,7 @@ function Home() {
     <div>
       <Helmet>
         <title>
-          🚀 Ganesh Prabhu – Product Manager & Digital Transformation Strategist
+          Ganesh Prabhu – Product Manager & Digital Transformation Strategist
         </title>
         <meta
           name="description"

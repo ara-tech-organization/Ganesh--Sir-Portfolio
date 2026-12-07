@@ -2,7 +2,7 @@
   "name": "ganesh-portfolio",
   "version": "0.1.0",
   "private": true,
- "homepage": "https://ara-tech-organization.github.io/Ganesh-Portfolio",
+ "homepage": "https://ara-tech-organization.github.io/Ganesh--Sir-Portfolio",
 
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
@@ -20,7 +20,7 @@
     "framer-motion": "^12.23.6",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-helmet-async": "^2.0.5",
+    "react-helmet-async": "^3.0.0",
     "react-router-dom": "^7.7.0",
     "react-scripts": "5.0.1",
     "react-scroll": "^1.9.3",
